@@ -26,8 +26,8 @@ import (
 	"vitess.io/vitess/go/sqlescape"
 	"vitess.io/vitess/go/sqltypes"
 
-	"github.com/mattrobenolt/ps-http-sim/internal/session"
-	"github.com/mattrobenolt/ps-http-sim/internal/vitess"
+	"github.com/davidcornu/ps-http-sim/internal/session"
+	"github.com/davidcornu/ps-http-sim/internal/vitess"
 )
 
 var (

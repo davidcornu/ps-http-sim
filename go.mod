@@ -1,4 +1,4 @@
-module github.com/mattrobenolt/ps-http-sim
+module github.com/davidcornu/ps-http-sim
 
 go 1.23.6
 
